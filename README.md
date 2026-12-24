@@ -88,6 +88,7 @@ Tools for newsletters, lifecycle campaigns, and nurture sequences.
 - [Braze](https://www.braze.com) - A customer engagement platform for lifecycle campaigns at scale.
 - [Marketo](https://business.adobe.com/products/marketo.html) - A B2B marketing automation platform for email campaigns, lead scoring, and nurture programs.
 - [beehiiv](https://www.beehiiv.com) - A newsletter platform with growth, referral, and monetization tools.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP.
 
 [Contribute to list!](#contributing)
 
