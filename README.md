@@ -25,6 +25,7 @@ Tools for automating repetitive marketing work. Common use cases include content
 - [Make](https://www.make.com) - A visual automation platform for connecting marketing apps and building multi-step workflows without code.
 - [Zapier](https://zapier.com) - An app-to-app automation tool for simple triggers and actions across marketing tools.
 - [Clay](https://www.clay.com) - A data enrichment and AI research platform for building audiences, researching accounts, and personalizing campaigns.
+- [Leadsets](https://www.leadsets.ai) - A B2B contact data API and remote MCP server for AI agents, for building prospect lists, enriching contacts and verifying emails.
 
 [Contribute to list!](#contributing)
 
